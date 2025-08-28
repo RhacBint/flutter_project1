@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>OKX Desktop Client</title>
+    <link rel="stylesheet" href="./iconfont/iconfont.css" />
+    <link rel="stylesheet" href="./chromeui.css" />
+    <link rel="stylesheet" href="./bootstrap-utilities.css" />
+  </head>
+  <body>
+    <div class="topbar">
+      <div class="topbar-row">
+        <div id="tabstrip">
+          <div class="toolbar">
+            <div class="page-controls">
+              <button id="goback" title="Go Back" disabled>
+                <i class="iconfont icon-google-back1"></i>
+              </button>
+              <button id="goforward" title="Go Forward" disabled>
+                <i class="iconfont icon-google-forward1"></i>
+              </button>
+              <button id="gohome" title="Go Home">
+                <i class="iconfont icon-google-home1"></i>
+              </button>
+              <button id="reload" title="Reload">
+                <i class="iconfont icon-google-refresh1"></i>
+              </button>
+            </div>
+            <div class="address-bar">
+              <input id="addressurl" spellcheck="false" disabled />
+            </div>
+          </div>
+          <ul class="tab-list">
+            <template id="tabtemplate">
+              <li class="tab">
+                <img class="favicon" />
+                <div class="title"></div>
+                <div class="control close">
+                  <i class="iconfont icon-google-delete1"></i>
+                </div>
+                <div class="line"></div>
+              </li>
+            </template>
+          </ul>
+          <div class="tab-actions">
+            <div id="createtab">
+              <i class="iconfont icon-google-plus1"></i>
+            </div>
+            <div class="app-drag"></div>
+          </div>
+          <div class="browser-action-list-wrapper">
+            <browser-action-list id="actions"></browser-action-list>
+            <div class="extension-updated-info" id="extension-updated-info"></div>
+          </div>
+        </div>
+        <!-- Windows controls by JS -->
+      </div>
+      <div id="win7-alert">
+        <img src="./img/win7_warning.svg" alt="win7 warn">
+        <div id="win7-alert_text">The current device is running Windows 7. To receive future client updates, please upgrade to Windows 10 or a higher version.</div>
+      </div>
+      <div id="content-protect-alert">
+        <div class="content-protect-inner">
+          <img src="./img/win7_warning.svg" alt="content protect warn">
+          <span id="content-protect_text" class="me-3" title="">Disabling screen sharing protection may expose your personal information and could lead to asset loss. Stay vigilant against scams conducted via meeting or screen-sharing software.</span>
+          <a class="btn-link" id="enable-content-protect">Enable screen sharing protection</a>
+          <span id="content-protect-desc" class="ms-1">(You can also enable/disable via the right-click menu).</span>
+        </div>
+        <img id="close-content-protect" src="./img/alert-close.svg" alt="close" />
+      </div>
+    </div>
+  </div>
+  <script src="./libs/sortable.js"></script>
+  <script src="./chromeui.js" type="module"></script>
+  </body>
+</html>

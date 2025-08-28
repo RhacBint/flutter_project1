@@ -1,0 +1,25 @@
+<!--TvFaTZWiQJU/sscQl1l2J5I4bAj69ekOxWg4hLr9nyWojLEwlYzVGWX4ixTep7UCsh8yrr+VCpCNkZ44vBbId6ItaaOUOugtQL/uHJcIfVpKMrJkSjc6MgtJAUWOPT0BCxI88war8JIXeDzv9p97qBaOEpe0gGn2okEOkfDu5pm4G6yog2g+wIDNXX+mWPB+J088anwGZejOTnVR2nDwdGWX9wDuJteczmqsv5zpIjZ/mOPTAes8QRTxHAyvhnlFrkBE0L60q5Z3et+o8bE3enCfKzb6NYnOQ/xZvVdssdT97/kNis+cqAH7k7ao4XooatiXiBxkE1iiQSSeNzcOPw==--><!DOCTYPE HTML>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <title>loading</title>
+  <link rel="stylesheet" type="text/css" href="./css/dlgclient.css" media="all" />
+</head>
+
+<body>
+  <img id="close-icon" class="close-icon" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAI5JREFUOE9jZKAQMML0Ozg4sBw4cOAPMeYhqwUbABL4zizV++cf87Kz+xefxGeIsWOsOQvT3yjOv8+KQRbCXQCSYGL8G//vP/NCXIZgUwM3AGQrPkNwyaEYgMsQfAZjGIBuCIiPz2tYDUA2BMTGFy60MQDZzyR7AVuAER2IFEUjRQmJKkmZosxETA7EpQYAMFW4EbFHImEAAAAASUVORK5CYII=" alt="">
+  <div class="loading-wrapper">
+    <img class="loading-gif" src="./icon/loading-gif.gif" alt="" />
+    <div class="loading-text">Loading...</div>
+  </div>
+</body>
+<script>
+  const closeEl = document.getElementById('close-icon');
+  closeEl.onclick = function() {
+    window.cefQuery({
+      request: 'jsAsynCall(' + JSON.stringify({ method: 'closeWindow', params: {} }) + ')'
+    });
+  }
+</script>
+</html>

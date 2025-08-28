@@ -1,0 +1,48 @@
+<html>
+    <head>
+      <title>Loading</title>
+      <meta charset="UTF-8">
+      <style>
+        body {
+          background-color: #000;
+          color: #ffffff;
+          font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          height: 100vh;
+          margin: 0;
+          overflow: hidden;
+        }
+        
+        .spinner {
+          width: 40px;
+          height: 40px;
+          animation: rotate 1.5s linear infinite;
+        }
+        
+        @keyframes rotate {
+          from {
+            transform: rotate(0deg);
+          }
+          to {
+            transform: rotate(360deg);
+          }
+        }
+      </style>
+    </head>
+    <body>
+      <svg class="spinner" viewBox="0 0 50 50">
+        <circle
+          cx="25"
+          cy="25"
+          r="20"
+          fill="none"
+          stroke="#1B82FF"
+          stroke-width="4"
+          stroke-linecap="round"
+          stroke-dasharray="60 120"
+        />
+      </svg>
+    </body>
+  </html>
